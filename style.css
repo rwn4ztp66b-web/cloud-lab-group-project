@@ -1,0 +1,39 @@
+/* =============================================================
+   style.css — Supplementary stylesheet for the group website
+   Academic color palette and typography overrides for Bootstrap 5
+   ============================================================= */
+
+/* ── Custom properties (academic color palette) ── */
+:root {
+  --clr-primary: #1a3a5c;   /* deep navy */
+  --clr-accent:  #c8a951;   /* gold */
+  --clr-bg:      #f8f9fa;
+  --clr-text:    #212529;
+}
+
+/* ── Base typography ── */
+body {
+  font-family: 'Georgia', serif;
+  background-color: var(--clr-bg);
+  color: var(--clr-text);
+}
+
+/* ── Header override ── */
+header.bg-primary {
+  background-color: var(--clr-primary) !important;
+}
+
+/* ── Navbar overrides ── */
+.navbar.bg-dark {
+  background-color: var(--clr-primary) !important;
+}
+
+.navbar-brand,
+.nav-link {
+  color: var(--clr-accent) !important;
+}
+
+/* ── Footer override ── */
+footer {
+  background-color: var(--clr-primary) !important;
+}
